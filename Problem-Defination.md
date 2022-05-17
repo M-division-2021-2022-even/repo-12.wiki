@@ -48,8 +48,7 @@ Design Light weight Two Cars(Master one and One slave) using plastic as material
 | 6 | Color of the cars should be red and black. |
 
 ## PROBLEM DEFINITION VER 1.2
-Design Light weight Two Cars(Master one and One slave) using plastic as material with medium durability and which can be controlled by wireless mode.
-
+Design Light weight Two Cars(Master one and One slave) using plastic as material with medium durability and which can be controlled by wireless mode under budget of rs.4000 of size 1ft*1ft*1ft of color black and red, which can run around continuously 3 hrs. continuously and which should be delivered with in 3 months.
 
 ### 3.4 IDENTIFY Functions
 | Sl. No. | Constraints Identified | 
@@ -59,3 +58,9 @@ Design Light weight Two Cars(Master one and One slave) using plastic as material
 | 3 | Bluetooth button should be integrated with Power button. |
 | 4 | It should have low battery indication. |
 | 5 | It should be noiseless or makes less noise. |
+
+# Problem Definition 1.3
+Design Light weight Two Cars(Master one and One slave) using plastic as material with medium durability and which can be controlled by wireless mode through Bluetooth and mobile app under budget of rs.4000 of size 1ft*1ft*1ft of color black and red, which can run around continuously 3 hrs. continuously, which can be completely charged under 1.5 hrs. with low battery indication and which can able to detect the obstacles and It should noiseless or makes less noise  which should be delivered with in 3 months.
+
+
+
