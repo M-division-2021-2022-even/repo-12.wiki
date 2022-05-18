@@ -31,7 +31,7 @@
 | 6 | The colours of the car should be attractive |
 
 ## PROBLEM DEFINITION VER 1.1
-Design lightweight Two Cars(Master one and One slave) using plastic with medium durability and which can be controlled by wirelessly.
+Design lightweight Two Cars(one master and one slave) using plastic with medium durability and which can be controlled by wirelessly.
 
 ### 3.4 IDENTIFY CONSTRAINTS
 | Sl. No. | Constraints Identified | 
