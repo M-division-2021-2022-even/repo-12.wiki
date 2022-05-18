@@ -1,5 +1,5 @@
 # NEED STATEMENT
-   _Women are gifted an art of multitasking. Women are in need of saving some time for personal care. So use of automatic filling machine save a certain amount of time in their daily routine_
+   
 
 ## 3.1 QUESTION AND ANSWERS
 |Sl.No.| QUESTIONS |ANSWER |O/F/C |
@@ -21,7 +21,7 @@
 |15| | Yes |Objective|
 |17|Is it should be durable? | Medium durability. |Objective|
 |18|Do you want less noise feature? | Yes. It should be noiseless or makes less noise |Function|
-|19|Is it portable? | Yes |Objective|
+|19|When should we delivered the Product| Within 3 months |Constraint|
 
 
 
