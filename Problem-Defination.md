@@ -1,12 +1,12 @@
-# NEED STATEMENT
+## # NEED STATEMENT
    
 
 ## 3.1 QUESTION AND ANSWERS
 |Sl.No.| QUESTIONS |ANSWER |O/F/C |
 |-----|-----------|-------|------|
-|1|Wha's kind of product do you want?|I want cars in which one(main car) will controlled by me and remaining cars controlled by the main car.| Objective |
+|1|What kind of product do you want?|I want cars in which the master car is controlled by me and the remaining cars are controlled by the master car.| Objective |
 |2|What is Your Budget? |It should not exceed 4000 Rupees.| Constraint|
-|3|What should be the size of cars?| 1ft*1ft*1ft| Constraint|
+|3|What should be the size of cars?| 1ftx1ftx1ft| Constraint|
 |4|How many sub(slave)cars do you want?| One | Constraint|
 |5|Do you want obstacle detection?| Yes. It should detect.| Function |
 |6|Do You need Separate button or integrated button for Bluetooth?|Integrated with power button | Function|
@@ -15,7 +15,7 @@
 |9|Remote control or mobile control? | Mobile App control |Function|
 |10|Do you need battery indicator? | yes. Low Battery-Indication |Function|
 |11|Is it should be portable? | Yes |Objective|
-|12|What Should be the charging time? | Around 1.5 hrs.|Constraint|
+|12|What Should be the charging time? | Around 1.5 hrs |Constraint|
 |13|What material should be used? | Plastic. |Objective|
 |14|What should be the color of car? | Red and Black |Objective|
 |15|Is it should be durable? | Medium durability. |Objective|
