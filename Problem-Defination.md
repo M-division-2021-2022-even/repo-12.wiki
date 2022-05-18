@@ -28,34 +28,35 @@
 | 3 | It should Plastic-made. |
 | 4 | It should be wireless-Control. |
 | 5 | Cars Must be Medium Durable. |
+| 6 | The colours of the car should be attractive |
 
 ## PROBLEM DEFINITION VER 1.1
-Design Light weight Two Cars(Master one and One slave) using plastic as material with medium durability and which can be controlled by wireless mode.
+Design lightweight Two Cars(Master one and One slave) using plastic with medium durability and which can be controlled by wirelessly.
 
 ### 3.4 IDENTIFY CONSTRAINTS
 | Sl. No. | Constraints Identified | 
 |---------|----------------------|
 | 1 | Budget should not exceed more than rs.4000 |
 | 2 | Battery Backup should be at least 3hrs.|
-| 3 | Product should be delivered with in 3 months. |
-| 4 | Size of the both cars should be 1ft*1ft*1ft. |
-| 5 | One slave car. |
+| 3 | Product should be delivered within 3 months. |
+| 4 | Size of both cars should be 1ftx1ftx1ft. |
+| 5 | Only one slave car. |
 | 6 | Color of the cars should be red and black. |
 
 ## PROBLEM DEFINITION VER 1.2
-Design Light weight Two Cars(Master one and One slave) using plastic as material with medium durability and which can be controlled by wireless mode under budget of rs.4000 of size 1ft*1ft*1ft of color black and red, which can run around continuously 3 hrs. continuously and which should be delivered with in 3 months.
+Design lightweight Two Cars(one master and one slave) using plastic with medium durability and which can be controlled wirelessly under the budget of ₹4000 of size 1ftx1ftx1ft and which can run around continuously for 3 hours continuously and should be delivered within 3 months.
 
 ### 3.4 IDENTIFY Functions
 | Sl. No. | Constraints Identified | 
 |---------|----------------------|
 | 1 | It should be Bluetooth-control.|
 | 2 | It Should detect the obstacles.|
-| 3 | Bluetooth button should be integrated with Power button. |
-| 4 | It should have low battery indication. |
+| 3 | Bluetooth button should be integrated with the power button. |
+| 4 | It should indicate if the battery is low |
 | 5 | It should be noiseless or makes less noise. |
 
 # Problem Definition 1.3
-Design Light weight Two Cars(Master one and One slave) using plastic as material with medium durability and which can be controlled by wireless mode through Bluetooth and mobile app under budget of rs.4000 of size 1ft*1ft*1ft of color black and red, which can run around continuously 3 hrs. continuously, which can be completely charged under 1.5 hrs. with low battery indication and which can able to detect the obstacles and It should noiseless or makes less noise  which should be delivered with in 3 months.
+Design two lightweight cars(one master and one slave) using plastic with attractive colours and medium durability, which can be controlled wirelessly through bluetooth and a mobile app under the budget of ₹4000 of size 1ftx1ftx1ft, which can run around continuously 3 hours continuously, which can be completely charged under 1.5 hours with low battery indication, object detection and it should not make much noise.
 
 
 
