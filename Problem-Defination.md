@@ -5,7 +5,7 @@
 |Sl.No.| QUESTIONS |ANSWER |O/F/C |
 |-----|-----------|-------|------|
 |1|What kind of product do you want?|I want cars in which the master car controlled by me will control the slave cars| Objective |
-|2|What is Your Budget? |It should not exceed 4000 Rupees.| Constraint|
+|2|What is Your Budget? |Cost of the cars should not exceed ₹4000| Constraint|
 |3|What should be the size of cars?| 1ft x 1ft x 1ft| Constraint|
 |4|How many sub(slave)cars do you want?| One | Constraint|
 |5|Do you want obstacle detection?| Yes. It should detect.| Function |
@@ -25,9 +25,9 @@
 |---------|----------------------|
 | 1 | Two cars with one master and one slave. |
 | 2 | It should be easily portable.|
-| 3 | It should Plastic-made. |
+| 3 | The cars should be made of plastic |
 | 4 | It should be wireless-Control. |
-| 5 | Cars Must be Medium Durable. |
+| 5 | Cars must be durable. |
 | 6 | The colours of the car should be attractive |
 
 ## PROBLEM DEFINITION VER 1.1
@@ -36,12 +36,12 @@ Design lightweight Two Cars(Master one and One slave) using plastic with medium 
 ### 3.4 IDENTIFY CONSTRAINTS
 | Sl. No. | Constraints Identified | 
 |---------|----------------------|
-| 1 | Budget should not exceed more than rs.4000 |
+| 1 | Cost of the cars should not exceed ₹4000 |
 | 2 | Battery Backup should be at least 3hrs.|
 | 3 | Product should be delivered within 3 months. |
-| 4 | Size of both cars should be 1ftx1ftx1ft. |
+| 4 | Size of both cars should be 1ft x 1ft x 1ft. |
 | 5 | Only one slave car. |
-| 6 | Color of the cars should be red and black. |
+| 6 | Cars should of attractive colours |
 
 ## PROBLEM DEFINITION VER 1.2
 Design lightweight Two Cars(one master and one slave) using plastic with medium durability and which can be controlled wirelessly under the budget of ₹4000 of size 1ftx1ftx1ft and which can run around continuously for 3 hours continuously and should be delivered within 3 months.
