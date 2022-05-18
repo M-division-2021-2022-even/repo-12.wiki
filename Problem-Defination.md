@@ -17,7 +17,7 @@
 |11|What should be the colour of the cars? | Attractive |Objective|
 |12|Is it should be durable? |  Yes. It should be Durable. |Objective|
 |13|When should the product be delivered?| Within 3 months |Constraint|
-
+|14|Should the master and slave robots be alike| Yes| Constraint|
 
 
 
