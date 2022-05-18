@@ -41,7 +41,6 @@ Design lightweight Two Cars(one master and one slave) using plastic with medium 
 | 3 | Product should be delivered within 3 months. |
 | 4 | Size of both cars should be 1ft x 1ft x 1ft. |
 | 5 | Only one slave car. |
-| 6 | Cars should of attractive colours |
 
 ## PROBLEM DEFINITION VER 1.2
 Design lightweight Two Cars(one master and one slave) using plastic with medium durability and which can be controlled wirelessly under the budget of ₹4000 of size 1ftx1ftx1ft and which can run around continuously for 3 hours continuously and should be delivered within 3 months.
