@@ -10,7 +10,7 @@
 |4|How many sub(slave)cars do you want?| One | Constraint|
 |5|Do you want obstacle detection?| Yes. It should detect.| Function |
 |6|Do You need Separate button or integrated button for Bluetooth?|Integrated with power button | Function|
-|7|What about battery backup?|At least 3 hrs.| Constraint|
+|7|What should be the battery backup?|At least 3 hrs.| Constraint|
 |8|Do you need wireless or wired Control? |Wireless | Objective|
 |9|Remote control or mobile control? | Mobile App control |Function|
 |10|Do you need battery indicator? | yes. Low Battery-Indication |Function|
@@ -18,10 +18,9 @@
 |12|What Should be the charging time? | Around 1.5 hrs.|Constraint|
 |13|What material should be used? | Plastic. |Objective|
 |14|What should be the color of car? | Red and Black |Objective|
-|15| | Yes |Objective|
-|17|Is it should be durable? | Medium durability. |Objective|
-|18|Do you want less noise feature? | Yes. It should be noiseless or makes less noise |Function|
-|19|When should we delivered the Product| Within 3 months |Constraint|
+|15|Is it should be durable? | Medium durability. |Objective|
+|16|Do you want less noise feature? | Yes. It should be noiseless or makes less noise |Function|
+|17|When should we delivered the Product| Within 3 months |Constraint|
 
 
 
