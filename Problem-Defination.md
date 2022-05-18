@@ -17,10 +17,10 @@
 |11|Is it should be portable? | Yes |Objective|
 |12|What Should be the charging time? | Around 1.5 hrs |Constraint|
 |13|What material should be used? | Plastic. |Objective|
-|14|What should be the color of car? | Red and Black |Objective|
-|15|Is it should be durable? | Medium durability. |Objective|
+|14|What should be the colour of the car? | Attractive |Objective|
+|15|What about durability? | Medium durability. |Objective|
 |16|Do you want less noise feature? | Yes. It should be noiseless or makes less noise |Function|
-|17|When should we delivered the Product| Within 3 months |Constraint|
+|17|When should the product be delivered?| Within 3 months |Constraint|
 
 
 
