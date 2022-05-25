@@ -60,7 +60,8 @@ Design two light Cars(one master and one slave) using good quality material, whi
 | 5 | Good Movement.|
 
 # Problem Definition 1.3
-Design two lightweight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under ₹4000 whose size is less than 1 cubic feet with minimum 2 hours of battery backup and should detect obstacles. It should detect the obstacles, sense, store and transmit information with good locomotion.
+Design two lightweight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under ₹4000 whose size is less than 1 cubic feet with around 2 hours of battery backup. It should detect and clear the obstacles, sense, store and transmit information with good locomotion. The cars should be delivered within three months.
+
 
 
 
