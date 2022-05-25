@@ -60,7 +60,7 @@ Design lightweight Two Cars(one master and one slave) using plastic with medium 
 | 5 | Good Movement.|
 
 # Problem Definition 1.3
-Design two lightweight cars(one master and one slave) using plastic with attractive colors and good durability, which can be controlled wirelessly through Bluetooth and a mobile app under the budget 4000,which has good movement and with good Ground clearance, which can detect the obstacles and able to store and send the information from controller to slave.
+Design two lightweight cars(one master and one slave) using good quality material under the budget 4000,which has good movement and with good Ground clearance, which can detect the obstacles and able to store and send the information from controller to slave.
 
 
 
