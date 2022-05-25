@@ -15,7 +15,7 @@
 |9|Is it should be portable? | Yes |Objective|
 |10|What material should be used? | Good quality material |Objective|
 |11|What should be the color of the cars? | Attractive |Objective|
-|12|Is it should be durable? |  Yes. It should be Durable. |Objective|
+|12|Should it be durable? |  Yes. It should be Durable. |Objective|
 |13|When should the product be delivered?| Within 3 months |Constraint|
 |14|What should be the battery backup?| Around 2 hrs.| Constraint|
 |15|Do you need a good ground clearance? | Yes. It should have good ground Clearance. |Function|
