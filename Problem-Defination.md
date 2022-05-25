@@ -13,7 +13,7 @@
 |7|Do you need wireless or wired Control? |Wireless | Objective |
 |8|Remote control or mobile app control? | Mobile App control |Function|
 |9|Is it should be portable? | Yes |Objective|
-|10|What material should be used? | Plastic. |Objective|
+|10|What material should be used? | Durable material |Objective|
 |11|What should be the color of the cars? | Attractive |Objective|
 |12|Is it should be durable? |  Yes. It should be Durable. |Objective|
 |13|When should the product be delivered?| Within 3 months |Constraint|
