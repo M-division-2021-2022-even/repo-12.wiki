@@ -52,12 +52,11 @@ Design two light Cars(one master and one slave) using good quality material, whi
 ### 3.4 IDENTIFY Functions
 | Sl. No. | Functions Identified | 
 |---------|----------------------|
-| 1 | It should be Bluetooth-control.|
-| 2 | It Should detect the obstacles.|
-| 3 | Button for ON-OFF.|
-| 4 | Good Ground clearance.|
-| 5 | Storing and sending Information.|
-| 5 | Good Movement.|
+| 1 | It should be wirelessly controllable|
+| 2 | It Should detect obstacles|
+| 3 | There should be a button to turn on and off the cars|
+| 4 | Storing of information sensed by master car and transferring it to slave car|
+| 5 | Proper turning, forward and backward rotation of wheels|
 
 # Problem Definition 1.3
 Design two lightweight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under ₹4000 whose size is less than 1 cubic feet with around 2 hours of battery backup. It should detect and clear the obstacles, sense, store and transmit information with good locomotion. The cars should be delivered within three months.
