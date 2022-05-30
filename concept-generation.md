@@ -22,3 +22,15 @@
 # 4.4 Generated Concepts
 ![ssss](https://user-images.githubusercontent.com/104895520/170960207-7e63b237-ea81-4468-b9fb-3972052b01a4.jpg)
 
+# 4.5 Concept by Tarun
+![image](https://user-images.githubusercontent.com/104917152/170962500-caa22396-5048-4aa4-8bc5-8c32cf80b2b1.png)
+
+# 4.6 Concept by Prajwal
+![image](https://user-images.githubusercontent.com/104917152/170962849-e8dcd79b-a038-4381-82aa-08e97de56361.png)
+
+# 4.6 Concept by Sushrut
+![image](https://user-images.githubusercontent.com/104917152/170962917-13372b37-6145-472f-9536-43bdc56836e3.png)
+
+# 4.6 Concept by Shrinivas
+![image](https://user-images.githubusercontent.com/104917152/170962953-204354c2-6a12-4f90-b3ce-84f2958e89f7.png)
+
