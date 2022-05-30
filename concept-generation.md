@@ -11,3 +11,6 @@
 |8|           | Stop and clear the Obstacles. |
 |9|Good Movement and Ground Clearance. | Accurate movement of wheels. |
 
+![WhatsApp Image 2022-05-30 at 2 12 54 PM](https://user-images.githubusercontent.com/105288288/170957151-5eda7b92-97b2-47d5-b7eb-7c2e6e3e6da6.jpeg)
+![WhatsApp Image 2022-05-30 at 2 12 53 PM](https://user-images.githubusercontent.com/105288288/170957174-d8244755-99d5-4a32-8704-8bf5dd44aeab.jpeg)
+![WhatsApp Image 2022-05-30 at 2 12 54 PM (1)](https://user-images.githubusercontent.com/105288288/170957210-2a0c1b1b-d31d-4a90-aba4-d386d85ce765.jpeg)
