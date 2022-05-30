@@ -12,11 +12,13 @@
 |9|Good Movement and Ground Clearance. | Accurate movement of wheels. |
 
 
-## Function Tree
-
+# 4.2 Function tree:
 ![image](https://user-images.githubusercontent.com/105288288/170957631-01c502d5-5a68-4959-bdb3-62c26dea31b5.png)
 
 
-![WhatsApp Image 2022-05-30 at 2 12 54 PM](https://user-images.githubusercontent.com/105288288/170957151-5eda7b92-97b2-47d5-b7eb-7c2e6e3e6da6.jpeg)
-![WhatsApp Image 2022-05-30 at 2 12 53 PM](https://user-images.githubusercontent.com/105288288/170957174-d8244755-99d5-4a32-8704-8bf5dd44aeab.jpeg)
-![WhatsApp Image 2022-05-30 at 2 12 54 PM (1)](https://user-images.githubusercontent.com/105288288/170957210-2a0c1b1b-d31d-4a90-aba4-d386d85ce765.jpeg)
+# 4.3 Morphological chart:
+![s](https://user-images.githubusercontent.com/104895520/170960137-37032044-5baa-4706-91b7-b3919f28f6ca.jpg)
+
+# 4.4 Generated Concepts
+![ssss](https://user-images.githubusercontent.com/104895520/170960207-7e63b237-ea81-4468-b9fb-3972052b01a4.jpg)
+
