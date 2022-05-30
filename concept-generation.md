@@ -17,10 +17,10 @@
 
 
 # 4.3 Morphological chart:
-![s](https://user-images.githubusercontent.com/104895520/170960137-37032044-5baa-4706-91b7-b3919f28f6ca.jpg)
+![image](https://user-images.githubusercontent.com/104917152/170963506-6372d8e0-d66f-43dc-821c-77f1261fea34.png)
 
 # 4.4 Generated Concepts
-![ssss](https://user-images.githubusercontent.com/104895520/170960207-7e63b237-ea81-4468-b9fb-3972052b01a4.jpg)
+![image](https://user-images.githubusercontent.com/104917152/170963566-bbd445e3-d10a-4a2c-b87e-02603fd36ec3.png)
 
 # 4.5 Concept by Tarun
 ![image](https://user-images.githubusercontent.com/104917152/170962500-caa22396-5048-4aa4-8bc5-8c32cf80b2b1.png)
