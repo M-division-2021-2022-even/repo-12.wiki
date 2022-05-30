@@ -47,7 +47,8 @@ Design two light Cars(one master and one slave) using good quality material, whi
 | 4 | Size of both cars should be less than 1 cubic feet |
 | 5 | Only one slave car. |
 
-## PROBLEM DEFINITION VER 1. Design two lightweight Cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under the budget of ₹4000 of size less than 1 cubic feet, which can run around for 2 hours continuously and should be delivered within 3 months.
+# PROBLEM DEFINITION VER 1:
+Design two lightweight Cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under the budget of ₹4000 of size less than 1 cubic feet, which can run around for 2 hours continuously and should be delivered within 3 months.
 
 ### 3.4 IDENTIFY Functions
 | Sl. No. | Functions Identified | 
@@ -58,7 +59,7 @@ Design two light Cars(one master and one slave) using good quality material, whi
 | 4 | Storing of information sensed by master car and transferring it to slave car|
 | 5 | Proper turning, forward and backward rotation of wheels|
 
-*# Problem Definition 1.3*
+**# Problem Definition 1.3**
 *Design two lightweight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under ₹4000 whose size is less than 1 cubic feet with around 2 hours of battery backup. It should detect and clear the obstacles, sense, store and transmit information with good locomotion. The cars should be delivered within three months.1. 1. > *
 
 
