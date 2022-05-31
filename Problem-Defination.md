@@ -38,7 +38,7 @@
 
 
 ##PROBLEM DEFINITION VER 1.1
-Design two light-weight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled.
+Design two light-weight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colours and wirelessly controlled.
 
 **3.4 IDENTIFIED CONSTRAINTS**
 | Sl. No. | Constraints Identified | 
@@ -50,19 +50,19 @@ Design two light-weight cars(one master and one slave) using good quality materi
 | 5 | There should be only one slave car |
 
 ##PROBLEM DEFINITION VER 1.2:
-Design two light-weight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under ₹4000 of size less than 1 cubic feet, which can run continuously for 2 hours. The cars should be delivered within 3 months.
+Design two light-weight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colours and wirelessly controlled under ₹4000 of size less than 1 cubic feet, which can run continuously for 2 hours. The cars should be delivered within 3 months.
 
 **3.4 IDENTIFIED FUNCTIONS**
 | Sl. No. | Functions Identified | 
 |---------|----------------------|
 | 1 | It should be wirelessly controllable|
 | 2 | It Should detect obstacles|
-| 3 | There should be a button to turn the cars on and off|
-| 4 | Information sensed by master car should be stored and transferred to the slave car|
+| 3 | Turning the cars on and off|
+| 4 | Information sensed by the master car should be stored and transferred to the slave car|
 | 5 | Proper turning, forward and backward rotation of wheels|
 
 ##Problem Definition 1.3
-*Design two lightweight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colors and wirelessly controlled under ₹4000 whose size is less than 1 cubic feet with around 2 hours of battery backup. It should detect and clear the obstacles, sense, store and transmit information with good locomotion. The cars should be delivered within three months.1. 1. > *
+*Design two lightweight cars(one master and one slave) using good quality material, which are easily portable, durable, of attractive colours and wirelessly controlled under ₹4000 whose size is less than 1 cubic feet with around 2 hours of battery backup. It should detect and clear the obstacles, sense, store and transmit information with good locomotion. The cars should be delivered within three months.1. 1. > *
 
 
 
