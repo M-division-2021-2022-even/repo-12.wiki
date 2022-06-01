@@ -34,7 +34,8 @@
 
 
 # 4.6 Concept by Sushrut
-![image](https://user-images.githubusercontent.com/104917152/170962917-13372b37-6145-472f-9536-43bdc56836e3.png)
+![image](https://user-images.githubusercontent.com/104917152/171324677-1057b8f8-4eb4-4233-b4c5-fb4b8b5709fa.png)
+
 
 # 4.6 Concept by Shrinivas
 ![image](https://user-images.githubusercontent.com/104917152/170962953-204354c2-6a12-4f90-b3ce-84f2958e89f7.png)
