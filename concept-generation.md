@@ -38,5 +38,6 @@
 
 
 # 4.6 Concept by Shrinivas
-![image](https://user-images.githubusercontent.com/104917152/170962953-204354c2-6a12-4f90-b3ce-84f2958e89f7.png)
+![image](https://user-images.githubusercontent.com/104917152/171333198-feb2cd9d-cfe4-451b-a9eb-2f5cf3a35e57.png)
+
 
