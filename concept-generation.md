@@ -4,13 +4,13 @@
 |1|  Controlling the cars                 |The master car should do according to the instructions received|
 |2|  Storing and sending information.     |Slave car should sense the actions of the master car|        
 |3|  Obstacle detection by master car     |Master car should store the information received from the user|
-|4|  Proper movement of wheels            |The master car should send the instructions received from the user and information collected during its motion 
+|4|                                       |The master car should send the instructions received from the user and information collected during its motion 
                                            to the slave car |
 |5|                                       |Transmit Information.|
 |6|                                       |The master car should sense obstacles in front of it|
 |7|                                       |The master car should indicate the user after it has detected an obstacle|
 |8|                                       |The master car should stop after detecting an obstacle|
-|9|                                       |Rotation and turning of wheels must be precise|
+|9|                                       
 
 
 # 4.2 Function tree:
