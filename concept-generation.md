@@ -8,8 +8,7 @@
 |5|                                       |Transmit Information.|
 |6|                                       |The master car should sense obstacles in front of it|
 |7|                                       |The master car should indicate the user after it has detected an obstacle|
-|8|                                       |The master car should stop after detecting an obstacle|
-|9|                                       
+|8|                                       |The master car should stop after detecting an obstacle|                                 
 
 
 # 4.2 Function tree:
