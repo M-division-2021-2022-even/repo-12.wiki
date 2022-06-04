@@ -18,10 +18,15 @@
 
 
 # 4.3 Morphological chart:
-![image](https://user-images.githubusercontent.com/104917152/170963506-6372d8e0-d66f-43dc-821c-77f1261fea34.png)
+![image](https://user-images.githubusercontent.com/104917152/171985651-69f92ca0-a32f-45ce-bb29-a622f1403b56.png)
+
+
 
 # 4.4 Generated Concepts
-![image](https://user-images.githubusercontent.com/104917152/170963566-bbd445e3-d10a-4a2c-b87e-02603fd36ec3.png)
+![image](https://user-images.githubusercontent.com/104917152/171985699-fd28e4de-4e70-4390-a17e-595292f8fbbd.png)
+
+
+
 
 # 4.5 Concept by Tarun
 ![mas](https://user-images.githubusercontent.com/104895520/171976557-94a54631-f9ab-439d-a4fa-84d7d9514c53.jpg)
