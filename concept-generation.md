@@ -24,9 +24,7 @@
 ![image](https://user-images.githubusercontent.com/104917152/170963566-bbd445e3-d10a-4a2c-b87e-02603fd36ec3.png)
 
 # 4.5 Concept by Tarun
-![image](https://user-images.githubusercontent.com/104917152/170962500-caa22396-5048-4aa4-8bc5-8c32cf80b2b1.png)
-
-# 4.6 Concept by Prajwal
+![mas](https://user-images.githubusercontent.com/104895520/171976557-94a54631-f9ab-439d-a4fa-84d7d9514c53.jpg)# 4.6 Concept by Prajwal
 ![image](https://user-images.githubusercontent.com/104917152/171266478-332d2a00-0598-4312-89ea-d6e234593b50.png)
 ![image](https://user-images.githubusercontent.com/104917152/171266491-916b494e-f296-4b6e-836d-6e65f6a75cb1.png)
 ![image](https://user-images.githubusercontent.com/104917152/171266503-b9afe8c6-e3a9-454c-a390-271013efb0f2.png)
