@@ -12,7 +12,8 @@
 
 
 # 4.2 Function tree:
-![image](https://user-images.githubusercontent.com/105288288/171324481-23223d6a-500c-418a-a4dd-f82377e202e4.png)
+![image](https://user-images.githubusercontent.com/104917152/173658473-0cb5e6d5-fb8c-4264-83b1-f90f34d38829.png)
+
 
 
 
