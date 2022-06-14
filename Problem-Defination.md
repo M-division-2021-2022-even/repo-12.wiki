@@ -1,5 +1,7 @@
 # NEED STATEMENT : Master And Slave Bot
 
+
+
 ## 3.1 QUESTION AND ANSWERS
 |Sl.No| QUESTION |ANSWER |Objective/Function/Constraint |
 |-----|-----------|-------|------|
@@ -23,7 +25,8 @@
 |18| Should the master car alert you when an obstacle is detected? | Yes | Function |
 
 
-**3.2 IDENTIFIED OBJECTIVES**
+
+## 3.2 IDENTIFIED OBJECTIVES
 | Sl. No. | Objectives Identified | 
 |---------|----------------------|
 | 1 | Two cars(One master and one slave) |
@@ -34,10 +37,13 @@
 | 6 | The cars should be light-weight |
 
 
-##PROBLEM DEFINITION 1.1 : 
-Design two lightweight attractive coloured cars(one master and one slave), which are durable and easily portable. 
 
-**3.3 IDENTIFIED CONSTRAINTS**
+## PROBLEM DEFINITION 1.1 : 
+### Design two lightweight attractive coloured cars(one master and one slave), which are durable and easily portable. 
+
+
+
+## 3.3 IDENTIFIED CONSTRAINTS
 | Sl. No. | Constraints Identified | 
 |--------|----------------------|
 | 1 | Cost of the cars should not exceed ₹4000 |
@@ -47,23 +53,28 @@ Design two lightweight attractive coloured cars(one master and one slave), which
 | 5 | There should be only one slave car |
 | 6 | The cars should have a ground clearance of 5-6 centimetres |
 
-##PROBLEM DEFINITION 1.2 : 
-Design two lightweight attractive coloured cars(one master and one slave), which are durable and easily portable with a volume lesser than 1 cubic feet.
-The cars should have a ground clearance of 5-6 centimetres and should be able to run for minimum 1.5 hours before being recharged. The cost of making the cars should not exceed ₹4000.
+
+
+## PROBLEM DEFINITION 1.2 : 
+### Design two lightweight attractive coloured cars(one master and one slave), which are durable and easily portable with a volume lesser than 1 cubic feet.
+### The cars should have a ground clearance of 5-6 centimetres and should be able to run for minimum 1.5 hours before being recharged. The cost of making the cars should not exceed ₹4000.
+
 
  
-**3.4 IDENTIFIED FUNCTIONS**
+## 3.4 IDENTIFIED FUNCTIONS
 | Sl. No. | Functions Identified | 
 |---------|----------------------|
 | 1 | The cars should be wirelessly controllable |
 | 2 | Master car should detect obstacles in front of it |
 | 3 | Turning the cars on and off |
-| 4 | Information sensed by the master car should be stored and transferred to the slave car|
+| 4 | Information sensed by the master car should be stored |
 | 5 | Master car should alert the operator when an obstacle is detected |
 | 6 | The cars should be able to move small objects in front of them |
 
-##PROBLEM DEFINITION 1.3 : 
-Design two lightweight attractive coloured wirelessly controlled durable and easily portable cars(one master and one slave) under ₹4000 with volume lesser than 1 cubic feet, ground clearance of 5-6 centimetres, minimum 1.5 hours of battery backup, which should be able to detect and move small objects in front of them.
+
+
+## PROBLEM DEFINITION 1.3 : 
+### Design two lightweight attractive coloured wirelessly controlled durable and easily portable cars(one master and one slave) under ₹4000 with volume lesser than 1 cubic feet, ground clearance of 5-6 centimetres, minimum 1.5 hours of battery backup, which should be able to detect small objects, alert eh operator and move the objects. 
 
 
 
