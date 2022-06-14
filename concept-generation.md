@@ -40,11 +40,11 @@
 
 
 
-# 4.6 Concept by Sushrut
+# 4.7 Concept by Sushrut
 ![image](https://user-images.githubusercontent.com/104917152/171324677-1057b8f8-4eb4-4233-b4c5-fb4b8b5709fa.png)
 
 
-# 4.6 Concept by Shrinivas
+# 4.8 Concept by Shrinivas
 ![image](https://user-images.githubusercontent.com/104917152/171333198-feb2cd9d-cfe4-451b-a9eb-2f5cf3a35e57.png)
 
 
