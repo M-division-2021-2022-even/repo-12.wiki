@@ -74,7 +74,7 @@
 
 
 ## PROBLEM DEFINITION 1.3 : 
-### Design two lightweight attractive coloured wirelessly controlled durable and easily portable cars(one master and one slave) under ₹4000 with volume lesser than 1 cubic feet, ground clearance of 5-6 centimetres, minimum 1.5 hours of battery backup, which should be able to detect small objects, alert eh operator and move the objects. 
+### Design two lightweight attractive coloured wirelessly controlled durable and easily portable cars(one master and one slave) under ₹4000 with volume lesser than 1 cubic feet, ground clearance of 5-6 centimetres, minimum 1.5 hours of battery backup, which should be able to detect small objects, alert the operator and move the objects. 
 
 
 
