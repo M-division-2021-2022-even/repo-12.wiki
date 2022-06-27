@@ -35,15 +35,3 @@ Materials required for subsystem 4 :
 |1| Board for outer body of camera |          |             |1         |        |
 |2| Camera                         |          |             |1         |        |
 |3| Camera stem                    |          |             |1         |        |
-
-
-
-|1| Chassis | 1 ||||
-|2| DC Motor| 4 ||||
-|3| Arduino Mega 2560 | 1 ||||
-|4| Wheel Axle | 2 ||||
-|5| Board for the body of master car | 1 ||||
-|6| Wheel | 4 ||||
-|7| Transmitter | 1 ||||
-|8| Power button | 1 ||||
-|9| Bluetooth receiver | 1 ||||
