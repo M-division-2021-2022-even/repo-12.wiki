@@ -31,7 +31,7 @@ Materials required for subsystem 3 :
 
 
 Materials required for subsystem 4 : 
-|Sl.No| Component                  | Material | Description | Quantity | Amount |
-|1| Board for outer body of camera |          |             |1         |        |
-|2| Camera                         |          |             |1         |        |
-|3| Camera stem                    |          |             |1         |        |
+|Sl.No| Component                  | Material | Description                                          | Quantity | Amount |
+|1| Body of camera holder          | Acrylic  | Used to make casing for camera                       |1         |        |
+|2| Camera                         |    -     | Used to detect obstacles in front of master car      |1         |        |
+|3| Camera stem                    |  Acrylic | Used to hold the camera along with its outer case    |1         |        |
