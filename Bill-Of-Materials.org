@@ -1,33 +1,33 @@
 Materials required for subsystem 1 : 
 
 |Sl.No| Component                   | Material | Description | Quantity | Amount | 
-|1| Chassis                         |          |             |          |       1|
-|2| DC Motor                        |          |             |          |       4|
-|3| Receiver                        |          |             |          |       1|
-|4| Transmitter                     |          |             |          |       4|
-|5| Power button                    |          |             |          |       1|
-|6| Body of master                  |          |             |          |       1|
-|7| Wheel                           |          |             |          |       4|
-|8| Wheel Axle                      |          |             |          |       2|
-|9| Bluetooth receiver              |          |             |          |       1|
+|1| Chassis                         |          |             |    1     |        |
+|2| DC Motor                        |          |             |    4     |        |
+|3| Receiver                        |          |             |    1     |        |
+|4| Transmitter                     |          |             |    4     |        |
+|5| Power button                    |          |             |    1     |        |
+|6| Body of master                  |          |             |    1     |        |
+|7| Wheel                           |          |             |    4     |        |
+|8| Wheel Axle                      |          |             |    2     |        |
+|9| Bluetooth receiver              |          |             |    1     |        |
+|10| Arduino Mega 2560              |          |             |    1     |        |
 
 
 Materials required for subsystem 2 : 
 
 |Sl.No| Component                   | Material | Description | Quantity | Amount |
-|1| Board for chassis               |          |             |          |       1|
-|2| Arduino Mega 2560               |          |             |          |       4|
-|3| Receiver                        |          |             |          |       1|
-|4| Encoder                         |          |             |          |       4|
-|5| Power button                    |          |             |          |       1|
-|6| Board for the body of slave car |          |             |          |       1|
-|7| Wheel                           |          |             |          |       4|
-|8| Wheel Axle                      |          |             |          |       2|
+|1| Chassis                         |          |             |    1     |        |
+|2| Receiver                        |          |             |    1     |        |
+|3| Encoder                         |          |             |    4     |        |
+|4| Power button                    |          |             |    1     |        |
+|5| Board for the body of slave car |          |             |    1     |        |
+|6| Wheel                           |          |             |    4     |        |
+|7| Wheel Axle                      |          |             |    2     |        |
 
 
 Materials required for subsystem 3 : 
 |Sl.No| Component | Material | Description | Quantity | Amount |
-|1| Smart phone   | 1        | -           |          |        | 
+|1| Smart phone   | 1        | -           |     1    |        | 
 
 
 Materials required for subsystem 4 : 
