@@ -47,6 +47,21 @@ Slave Bot Circuit Diagram :
 ![image](https://user-images.githubusercontent.com/104917152/176225215-e3fcf234-de16-4b75-a2bc-7dca7021d3b2.png)
 
 
+# Flow charts : 
+
+
+## Camera sub-system : 
+![image](https://user-images.githubusercontent.com/104917152/176252750-16ba064d-de88-4ce9-b888-85e125f6ad18.png)
+
+
+## Mobile and master car interface : 
+![image](https://user-images.githubusercontent.com/104917152/176252861-c640c1db-52a9-4a45-aa98-6d3d7fadaef1.png)
+
+
+## Master car sub-system : 
+
+
+
 #### To know more about master and slave bots, how they work and other information, follow the links given below 
 
 https://nevonprojects.com/multi-robot-coordination-for-swarm-robotics/
