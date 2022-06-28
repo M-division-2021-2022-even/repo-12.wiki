@@ -6,11 +6,15 @@ Slave Bot Circuit Diagram :
 
 ![slave Circuit diagram](http://1.bp.blogspot.com/-y5AwOvHucRI/VJQAJLOoPfI/AAAAAAAAAW0/i3kapS6UI2c/s1600/slave.jpg) 
 
-### Parts of master car
+# Parts of master car
 
-Outer body : 
-Chassis : 
-Wheel : 
+### Outer body : 
+![image](https://user-images.githubusercontent.com/104917152/176220266-7231fef3-9ae8-4949-b293-93b43f6eeed0.png)
+
+### Chassis : 
+### Wheel :
+![image](https://user-images.githubusercontent.com/104917152/176221671-0dce12cc-9ae4-49b7-8480-4580bae85494.png)
+ 
 Wheel axle : 
 
 
