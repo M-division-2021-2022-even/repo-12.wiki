@@ -23,6 +23,7 @@ Materials required for subsystem 2 :
 |5| Body of slave car               | Acrylic  | Protects the components of the car                                    |    1     |        |
 |6| Wheel                           |   -      | Responsible for the movement of the car                               |    4     |        |
 |7| Wheel Axle                      |  -       | Joins two wheels                                                      |    2     |        |
+|8| Rack and pinion                 |    -     | Move objects present in front of the car                              |    1     |        | 
 
 
 Materials required for subsystem 3 : 
