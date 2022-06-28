@@ -1,28 +1,27 @@
 Materials required for subsystem 1 : 
 
-|Sl.No| Component                   | Material | Description | Quantity | Amount | 
-|1| Chassis                         |  Acrylic |             |    1     |        |
-|2| DC Motor                        |   -      |             |    4     |        |
-|3| Receiver                        |   -      |             |    1     |        |
-|4| Transmitter                     |   -      |             |    4     |        |
-|5| Power button                    | Plastic  |             |    1     |        |
-|6| Body of master car              | Acrylic  |             |    1     |        |
-|7| Wheel                           |   -      |             |    4     |        |
-|8| Wheel Axle                      |   -      |             |    2     |        |
-|9| Bluetooth receiver              |   -      |             |    1     |        |
-|10| Arduino Mega 2560              |   -      |             |    1     |        |
+|Sl.No| Component                   | Material | Description                                  | Quantity | Amount | 
+|1| Chassis                         |  Acrylic | Chassis holds the circuit components         |    1     |        |
+|2| DC Motor                        |   -      | DC motor is used to rotate wheels            |    4     |        |
+|3| Bluetooth Receiver              |   -      | Used to receive information from mobile      |    1     |        |
+|4| Transmitter                     |   -      | Used to transmit information to slave car    |    4     |        |
+|5| Power button                    | Plastic  | Used to complete the circuit                 |    1     |        |
+|6| Body of master car              | Acrylic  | Protects the components of the ca            |    1     |        |
+|7| Wheel                           |   -      | Responsible for the movement of the car      |    4     |        |
+|8| Wheel Axle                      |   -      | Joins two wheels                             |    2     |        |
+|9| Arduino Mega 2560               |   -      | Controls the entire system                   |    1     |        |
 
 
 Materials required for subsystem 2 : 
 
-|Sl.No| Component                   | Material | Description | Quantity | Amount |
-|1| Chassis                         |  Acrylic |             |    1     |        |
-|2| Receiver                        |  -       |             |    1     |        |
-|3| Encoder                         | -        |             |    4     |        |
-|4| Power button                    | Plastic  |             |    1     |        |
-|5| Body of slave car               | Acrylic  |             |    1     |        |
-|6| Wheel                           |   -      |             |    4     |        |
-|7| Wheel Axle                      |  -       |             |    2     |        |
+|Sl.No| Component                   | Material | Description                                                           | Quantity | Amount |
+|1| Chassis                         |  Acrylic | Chassis holds the circuit components                                  |    1     |        |
+|2| Receiver                        |  -       | Receives information from the master car                              |    1     |        |
+|3| Encoder                         | -        | Stores the information about the rotation of wheels of the master car |    4     |        |
+|4| Power button                    | Plastic  | Used to complete the circuit                                          |    1     |        |
+|5| Body of slave car               | Acrylic  | Protects the components of the car                                    |    1     |        |
+|6| Wheel                           |   -      | Responsible for the movement of the car                               |    4     |        |
+|7| Wheel Axle                      |  -       | Joins two wheels                                                      |    2     |        |
 
 
 Materials required for subsystem 3 : 
