@@ -6,7 +6,7 @@ Slave Bot Circuit Diagram :
 
 ![slave Circuit diagram](http://1.bp.blogspot.com/-y5AwOvHucRI/VJQAJLOoPfI/AAAAAAAAAW0/i3kapS6UI2c/s1600/slave.jpg) 
 
-#### To know more about this master and slave bots and how they will work and other information you can follow the links given below 
+#### To know more about master and slave bots, how they work and other information, follow the links given below 
 
 https://nevonprojects.com/multi-robot-coordination-for-swarm-robotics/
 
