@@ -10,6 +10,7 @@ Materials required for subsystem 1 :
 |7| Wheel                           |   -      | Responsible for the movement of the car      |    4     |        |
 |8| Wheel Axle                      |   -      | Joins two wheels                             |    2     |        |
 |9| Arduino Mega 2560               |   -      | Controls the entire system                   |    1     |        |
+|10| Rack and pinion                |    -     | Move objects present in front of the car     |    1     |        |  
 
 
 Materials required for subsystem 2 : 
