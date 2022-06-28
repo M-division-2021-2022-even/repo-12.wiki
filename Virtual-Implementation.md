@@ -12,23 +12,40 @@ Slave Bot Circuit Diagram :
 ![image](https://user-images.githubusercontent.com/104917152/176220266-7231fef3-9ae8-4949-b293-93b43f6eeed0.png)
 
 ### Chassis : 
+![image](https://user-images.githubusercontent.com/104917152/176223485-87c2afdf-29e7-48fd-ac56-57b03c746780.png)
+
 ### Wheel :
 ![image](https://user-images.githubusercontent.com/104917152/176221671-0dce12cc-9ae4-49b7-8480-4580bae85494.png)
  
-Wheel axle : 
+### Wheel axle : 
+![image](https://user-images.githubusercontent.com/104917152/176223102-e2d86a1e-7f71-4af8-9135-dba43f081009.png)
 
 
-### Parts of slave car : 
-Outer body : 
-Chassis : 
-Wheel : 
-Wheel axle : 
+
+# Parts of slave car : 
+
+### Outer body : 
+![image](https://user-images.githubusercontent.com/104917152/176223653-22c040a6-b73a-459d-ad0d-e5104959b804.png)
+
+### Chassis :
+![image](https://user-images.githubusercontent.com/104917152/176223463-f2cade50-fdeb-45d5-a9af-6a52c8d8bae5.png)
+ 
+### Wheel : 
+![image](https://user-images.githubusercontent.com/104917152/176223175-7c2fc3a6-b4e7-4d37-bc78-8e8d8fdb8b3f.png)
+ 
+### Wheel axle : 
+![image](https://user-images.githubusercontent.com/104917152/176223222-253db362-f151-48ac-baf8-ef96703df2e6.png)
 
 
-### Parts of camera subsystem : 
-Outer body : 
-Stem : 
-Camera : 
+
+# Parts of camera subsystem : 
+
+### Outer body :
+![image](https://user-images.githubusercontent.com/104917152/176224494-be2bc4e3-dda6-4e80-8541-133bcbd76fb1.png)
+ 
+### Stem : 
+![image](https://user-images.githubusercontent.com/104917152/176225215-e3fcf234-de16-4b75-a2bc-7dca7021d3b2.png)
+
 
 #### To know more about master and slave bots, how they work and other information, follow the links given below 
 
