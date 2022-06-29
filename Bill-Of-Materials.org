@@ -42,10 +42,10 @@ Materials required for subsystem 4 :
 # Bill of total materials required : 
 |Sl.No| Component            | Cost per piece | No of pieces required | Total cost |
 |1| DC Motors                | 135            |        8              |    1080    |
-|2| Bluetooth receiver       |                |                       |            |
-|3| Transmitter and receiver |                |                       |            |
-|4| Power button             |                |                       |            |
-|5| Wheels                   |                |                       |            |
+|2| Bluetooth receiver       |  429           |       1               |    429     |
+|3| Transmitter and receiver |  68            |        1              |  68        |
+|4| Power button             |     10         |         2             |  20        |
+|5| Wheels                   |    25          |         8             |   200      |
 |6| Rack and pinion          |                |                       |            |
-|7| Encoders                 |                |                       |            |
-|8| Camera                   |                |                       |            | 
+|7| Encoders                 |     51         |          4            |   204      |
+|8| Camera                   |     249        |          1            |   249      | 
