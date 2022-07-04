@@ -50,16 +50,20 @@ Slave Bot Circuit Diagram :
 # Flow charts : 
 
 
-## Camera sub-system : 
-![image](https://user-images.githubusercontent.com/104917152/176252750-16ba064d-de88-4ce9-b888-85e125f6ad18.png)
+## Ultrasonic sensor : 
+![image](https://user-images.githubusercontent.com/104917152/177082180-d1514f4b-79d6-4523-85d2-ccbd2f0e6726.png)
 
 
 ## Mobile and master car interface : 
-![image](https://user-images.githubusercontent.com/104917152/176252861-c640c1db-52a9-4a45-aa98-6d3d7fadaef1.png)
+![image](https://user-images.githubusercontent.com/104917152/177082232-33f79825-b848-4712-b7fa-60330362a497.png)
 
 
 ## Master car sub-system : 
+![image](https://user-images.githubusercontent.com/104917152/177082294-a20a19a8-39ec-4d27-b5be-454b376089fd.png)
 
+
+## Slave car sub-system : 
+![image](https://user-images.githubusercontent.com/104917152/177082423-e8c41abb-db25-4af1-8865-318ac5d4f7d3.png)
 
 
 #### To know more about master and slave bots, how they work and other information, follow the links given below 
