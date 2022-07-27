@@ -1,6 +1,4 @@
-
-
-## 8.1 Materials required for subsystem 1  
+##  8.1 : Materials required for subsystem 1  
 
 |Sl.No| Component                   | Material | Description                                  | Quantity | Amount per piece | 
 |1| Chassis                         |  Acrylic | Chassis holds the circuit components         |    1     |   -              |
@@ -15,7 +13,7 @@
 |10| Rack and pinion                |    -     | Move objects present in front of the car     |    1     |     -            |  
 
 
-## 8.2 Materials required for subsystem 2  
+## 8.2 : Materials required for subsystem 2  
 
 |Sl.No| Component                   | Material | Description                                                           | Quantity | Amount per piece |
 |1| Chassis                         |  Acrylic | Chassis holds the circuit components                                  |    1     |        -         |
@@ -28,17 +26,17 @@
 |8| Rack and pinion                 |    -     | Move objects present in front of the car                              |    1     |                  | 
 
 
-## 8.3 Materials required for subsystem 3 
+## 8.3 : Materials required for subsystem 3 
 |Sl.No| Component | Material | Description                         | Quantity | Amount |
 |1| Smart phone   | 1        | To control the master car           |     1    |   -    | 
 
 
-## 8.4 Materials required for subsystem 4  
+## 8.4 : Materials required for subsystem 4  
 |Sl.No| Component                  | Material | Description                                          | Quantity | Amount |
 |1| Ultrasonic sensor              | -        | Used to detect obstacles in front of the master car  |1         |   -    |
 
 
-## 8.5 Bill of total materials required  
+## 8.5 : Bill of total materials required  
 |Sl.No| Component            | Cost per piece | No of pieces required | Total cost |
 |1| BO Motors                | 135            |        8              |    1080    |
 |2| Bluetooth receiver       |  429           |       1               |    429     |
