@@ -1,8 +1,8 @@
-5.1 Materials required for subsystem 1 : 
+## 8.1 Materials required for subsystem 1  
 
 |Sl.No| Component                   | Material | Description                                  | Quantity | Amount per piece | 
 |1| Chassis                         |  Acrylic | Chassis holds the circuit components         |    1     |   -              |
-|2| DC Motor                        |   -      | DC motor is used to rotate wheels            |    4     |   135            |
+|2| BO Motor                        |   -      | DC motor is used to rotate wheels            |    4     |   135            |
 |3| Bluetooth Receiver              |   -      | Used to receive information from mobile      |    1     |   429            |
 |4| Transmitter                     |   -      | Used to transmit information to slave car    |    4     |68(with receiver) |
 |5| Power button                    | Plastic  | Used to complete the circuit                 |    1     |     10           |
@@ -13,7 +13,7 @@
 |10| Rack and pinion                |    -     | Move objects present in front of the car     |    1     |     -            |  
 
 
-5.2 Materials required for subsystem 2 : 
+## 8.2 Materials required for subsystem 2  
 
 |Sl.No| Component                   | Material | Description                                                           | Quantity | Amount per piece |
 |1| Chassis                         |  Acrylic | Chassis holds the circuit components                                  |    1     |        -         |
@@ -26,26 +26,22 @@
 |8| Rack and pinion                 |    -     | Move objects present in front of the car                              |    1     |                  | 
 
 
-5.3 Materials required for subsystem 3 : 
-|Sl.No| Component | Material | Description | Quantity | Amount |
-|1| Smart phone   | 1        | -           |     1    |   -    | 
+## 8.3 Materials required for subsystem 3 
+|Sl.No| Component | Material | Description                         | Quantity | Amount |
+|1| Smart phone   | 1        | To control the master car           |     1    |   -    | 
 
 
-5.4 Materials required for subsystem 4 : 
+## 8.4 Materials required for subsystem 4  
 |Sl.No| Component                  | Material | Description                                          | Quantity | Amount |
-|1| Body of camera holder          | Acrylic  | Used to make casing for camera                       |1         |   -    |
-|2| Camera                         |    -     | Used to detect obstacles in front of master car      |1         |  249   |
-|3| Camera stem                    |  Acrylic | Used to hold the camera along with its outer case    |1         |    -   |
+|1| Ultrasonic sensor              | -        | Used to detect obstacles in front of the master car  |1         |   -    |
 
 
-
-5.5 Bill of total materials required : 
+## 8.5 Bill of total materials required  
 |Sl.No| Component            | Cost per piece | No of pieces required | Total cost |
-|1| DC Motors                | 135            |        8              |    1080    |
+|1| BO Motors                | 135            |        8              |    1080    |
 |2| Bluetooth receiver       |  429           |       1               |    429     |
 |3| Transmitter and receiver |  68            |        1              |  68        |
 |4| Power button             |     10         |         2             |  20        |
 |5| Wheels                   |    25          |         8             |   200      |
 |6| Rack and pinion          |                |                       |            |
-|7| Encoders                 |     51         |          4            |   204      |
-|8| Camera                   |     249        |          1            |   249      | 
+|7| Ultrasonic sensor        |     249        |          1            |   249      | 
