@@ -1,4 +1,5 @@
-##  8.1 : Materials required for subsystem 1  
+## 8.1 : Materials required for subsystem 1  
+
 
 |Sl.No| Component                   | Material | Description                                  | Quantity | Amount per piece | 
 |1| Chassis                         |  Acrylic | Chassis holds the circuit components         |    1     |   -              |
